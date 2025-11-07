@@ -1,0 +1,38 @@
+Metadata-Version: 2.4
+Name: sampdfextractor
+Version: 0.1.0
+Summary: Automatically detect and extract text from scanned and normal PDFs.
+Home-page: https://github.com/yourusername/sampdfextractor
+Author: Your Name
+Author-email: you@example.com
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: PyMuPDF
+Requires-Dist: easyocr
+Requires-Dist: pandas
+Requires-Dist: Pillow
+Dynamic: author
+Dynamic: author-email
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: home-page
+Dynamic: license-file
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
+
+# 🧩 sampdfextractor
+
+A lightweight Python package to **automatically detect** and **extract text** from both scanned (image-based) and normal (text-based) PDFs.
+
+## 🚀 Features
+- Detects PDF type automatically  
+- Uses OCR (EasyOCR) for scanned PDFs  
+- Extracts text directly from digital PDFs  
+- Exports results to JSON  
+
+## 📦 Installation
+
+```bash
+pip install sampdfextractor
